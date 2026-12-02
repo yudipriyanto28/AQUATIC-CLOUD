@@ -1,0 +1,21 @@
+PANDUAN MEMBUKA PROYEK AQUATIC DI VISUAL STUDIO CODE
+
+1. Download file ZIP AQUATIC_CLOUD_V2.zip.
+2. Klik kanan file ZIP > Extract All / Ekstrak Semua.
+3. Buka Visual Studio Code.
+4. Pilih File > Open Folder.
+5. Masuk ke folder hasil ekstrak, lalu pilih folder AQUATIC_CLOUD (folder utama, BUKAN css atau js).
+6. Di panel Explorer harus terlihat file index.html, login.html, pegawai.html, departemen.html, laporan.html, README.md, serta folder css dan js.
+7. Klik panah di samping folder css. Di dalamnya harus ada style.css.
+8. Klik panah di samping folder js. Di dalamnya harus ada app.js.
+9. Klik kanan login.html > Open with Live Server.
+
+LOGIN DEMO
+Username: admin
+Password: aquatic123
+
+PENTING:
+- Jangan memilih folder css atau js sebagai folder proyek utama.
+- File style.css ada di css/style.css.
+- File app.js ada di js/app.js.
+- Aplikasi ini versi frontend HTML/CSS/JavaScript. Data tersimpan di LocalStorage browser, belum memakai database cloud.
